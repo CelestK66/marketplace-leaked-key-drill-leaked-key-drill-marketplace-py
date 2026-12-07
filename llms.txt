@@ -1,0 +1,19 @@
+# marketplace-leaked-key-drill-leaked-key-drill-marketplace-py
+
+> Python marketplace service for reporting a leaked key, rotating a temporary key, and checking log evidence.
+
+## What this repository proves
+
+User outcome: A focused typed workflow for making a key-leak decision and preserving blast-radius evidence.
+Use case: marketplace key incident
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.account.keys.suspected_compromise`
+
+Infrai capabilities used: account.keys.suspected_compromise, account.keys.create, account.keys.rotate, logs.search
+Runnable entry points: see README.md
+Verification sources: `tests/test_marketplace_key_drill.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
